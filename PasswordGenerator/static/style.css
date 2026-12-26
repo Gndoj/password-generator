@@ -1,0 +1,7 @@
+body { background: #e8edf5; color: #14213d; }
+main { max-width: 30rem; }
+#password { display: block; min-height: 6rem; padding: 1.25rem; background: #14213d; color: #fff;
+  border-radius: .75rem .75rem 0 0; font: 1.4rem/1.5 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
+#meter { height: .4rem; width: 0; background: #c0392b; }
+#meter[data-level="Mesatar"] { background: #d99a00; }
+#meter[data-level="I fortë"] { background: #1e8e5a; }
